@@ -49,6 +49,15 @@ AccountNumber/##/PinCode/##/ClientName/##/PhoneNumber/##/AccountBalance
 
 The included records are sample data for development and practice.
 
+## Documentation
+
+- [Program Flow](docs/PROGRAM_FLOW.md): explains the menu flow and the sequence of client-management operations.
+- [Data File and Persistence](docs/DATA_FILE_AND_PERSISTENCE.md): explains the client record format, parsing, and file updates.
+
+## Related Project
+
+See [Bank Management System Extension](https://github.com/abogazee515-droid/Bank-Management-System-Extension-) for the extended version with deposit, withdrawal, and total-balance functionality.
+
 ## Notes
 
 - This repository preserves the original source code as submitted.
