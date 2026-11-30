@@ -1,0 +1,47 @@
+# Visual Studio user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+out/
+build/
+
+# Visual Studio generated files
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.ipch/
+ipch/
+*.pch
+*.obj
+*.o
+*.ilk
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+*.tlog/
+*.lastbuildstate
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swn
